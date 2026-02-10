@@ -1,0 +1,23 @@
+
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Analyze - AI Health Companion</title><link rel="stylesheet" href="/static/css/style.css"></head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="logo"><img src="/static/img/pink_ribbon.svg" width="48"></div>
+    <div class="title"><h1>Analyze Image</h1><p class="small-muted">Upload an image to get a prediction</p></div>
+    <div class="nav"><a class="btn" href="/">Home</a><a class="btn" href="/chat.html">Chat</a><a class="btn" href="/dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <div class="upload-area">
+      <input type="file" id="imgfile" accept="image/*">
+      <div style="margin-top:10px"><button class="btn" onclick="analyzeImage('imgfile','result')">Analyze</button></div>
+    </div>
+    <div id="result"></div>
+  </div>
+  <div class="footer card">Quick tips: Use clear, well-lit images. This demo is NOT a medical diagnosis.</div>
+</div>
+<script src="/static/js/analyze.js"></script>
+</body>
+</html>
